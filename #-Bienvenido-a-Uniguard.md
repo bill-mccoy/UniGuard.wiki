@@ -1,5 +1,3 @@
-# Bienvenido a Uniguard
-
 **Uniguard** es una plataforma de verificación académica diseñada para integrar **Discord** y **Minecraft** de forma segura y automatizada.  
 Su objetivo es permitir que solo estudiantes con correos universitarios válidos puedan autenticarse y obtener acceso a servidores y comunidades.
 
